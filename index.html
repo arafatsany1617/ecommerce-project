@@ -3,9 +3,196 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="this is an commerce project for making arafat express">
     <title>E-commerce project</title>
+
+    <!-- Google Fonts link -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+
+
+
+
+
+    
+    <!-- font awesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+<!-- navbar starts here -->
+    <i class="fa fa-bars fa-2x" id="menu-icon"></i>
+<nav id="menu" class="hidden">
+    <ul class="nav-upper flex-space-around">
+        <li class="nav__list"><a href="index.html" class="nav__link">Home</a></li>
+
+        <li class="nav__list"><a href="register.html" class="nav__link">Register</a></li>
+
+        <li class="nav__list"><a href="login.html" class="nav__link">Login</a></li>
+
+        <li class="nav__list"><a href="/index.html" class="nav__link">Logout</a></li>
+
+        <li class="nav__list"><a href="contact.html" class="nav__link">Contact</a></li>
+
+        <li class="nav__list"><a href="profile.html" class="nav__link">
+            <img class="profile-icon" src="images/profile1.png" alt="profile-icon">
+        </a></li>
+    </ul>
+
+    <ul class="nav-lower flex-space-around">
+        <li class="nav__list"><a href="/index.html" class="nav__brand nav__link" >Arafat Express</a></li>
+        
+        <li class="nav__list"><a href="/card.html" class="nav__link">
+            <span><i class="fa-solid fa-cart-shopping"></i></span>
+            Cart to Product - $124.40
+        </a></li>
+    </ul>
+</nav>
+
+
+<!-- navbar ends here -->
+
+
+
+<!-- header starts here -->
+ <header class="header">
+    <div class="banner flex-space-around">
+        <marquee class="banner__title" behavior="" direction="">50% Sales going on</marquee>
+    </div>
+    <div class="features flex-space-around">
+        <article class="feature flex-center">
+            <i class="fa-solid fa-truck-fast feature__icon"></i>
+            <h3>Shipping within 7 days</h3>
+        </article>
+        <article class="feature flex-center">
+            <i class="fa-regular fa-comment-dots feature__icon"></i>
+            <h3>Support 24/7</h3>
+        </article>
+        <article class="feature flex-center">
+            <i class="fa-regular fa-credit-card feature__icon"></i>
+            <h3>Safe Payment</h3>
+        </article>
+    </div>
+ </header>
+<!-- header ends here -->
+
+<main class="flex-center">
+     <div class="sidebar">
+        <section class="categories-section">
+            <h3 class="section-title">Categories</h3>
+            <ul>
+                <li class="list__item">
+                    <label for="phone">
+                        <input type="checkbox" name="phone" id="phone" value="phone">Phone
+                    </label>
+                </li>
+                <li class="list__item">
+                    <label for="tablets">
+                        <input type="checkbox" name="tablets" id="tablets" value="tablets">Tablets
+                    </label>
+                </li>
+                <li class="list__item">
+                    <label for="telivisions">
+                        <input type="checkbox" name="telivisions" id="telivisions" value="telivisions">Telivisions
+                    </label>
+                <li class="list__item">
+                    <label for="computer">
+                        <input type="checkbox" name="computer" id="computer" value="computer">Computer
+                    </label>
+                <li class="list__item">
+                    <label for="headphones">
+                        <input type="checkbox" name="headphones" id="headphones" value="headphones">Headphones
+                    </label>
+                </li>
+            </ul>
+        </section>
+
+
+        <section class="price-section">
+            <h3 class="section-title">Price Range</h3>
+            <ul>
+                <li class="list__item">
+                    <label for="price1">
+                        <input type="radio" name="price" id="price1" value="[0,20]">$0-$20
+                    </label>
+                    </li>
+                <li class="list__item">
+                    <label for="price2">
+                        <input type="radio" name="price" id="price" value="[51,100]">$51-$100
+                    </label>
+                <li class="list__item">
+                    <label for="price4">
+                        <input type="radio" name="price" id="price4" value="[101,250]">$101-$250
+                    </label>
+                <li class="list__item">
+                    <label for="price5">
+                        <input type="radio" name="price" id="price5" value="[250,500]">$250-$500
+                    </label>
+            </ul>
+        </section>
+
+          <section class="shipping-section">
+            <h3 class="section-title">Shipping Options</h3>
+            <ul>
+                <li class="list__item">
+                    <label for="free">
+                        <input type="radio" name="shipping" id="free" value="free">Free
+                    </label>
+                    </li>
+                <li class="list__item">
+                    <label for="paid">
+                        <input type="radio" name="shipping" id="paid" value="free">Paid
+                    </label>
+                    </li>
+                    </ul>
+                    </section>
+      
+     </div>
+     <div class="main-content">
+        <section class="actions flex-space-around">
+            <div class="actions__sort">
+                <label for="sort">Sort By :</label>
+                <select name="sort" id="sort">
+                    <option value="sold">Most sold first</option>
+                    <option value="rating">Most rated first</option>
+                    <option value="price">Cheapest first</option>
+                    <option value="arrival">Newest first</option>
+                    <option value="discount">Biggest discount first</option>
+                </select>
+            </div>
+            <div class="actions__search">
+                <input type="text" placeholder="Search Product">
+                <button class="btn">
+                    <i class="fa-sharp fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+        </section>
+     </div>
+</main>
+
+<!-- footer starts here -->
+
+
+<footer class="footer flex-space-around">
+    <div class="flex-space-around">
+        <label for="subscribe">Subscribe To Newsletter: </label>
+        <input type="email" id="subscribe" name="subscribe" class="footer__input" placeholder="Your Email">
+        <button class="btn btn-subscribe">Subscribe</button>
+    </div>
+    <div>
+        <p>&copy; Copyright 2025 Arafat Express. All right rserved</p>
+    </div>
+</footer>
+
+
+
+
+<!-- footer ends here -->
+
+
+
+
+<script src="scripts/index.js"></script> 
 </body>
 </html>
